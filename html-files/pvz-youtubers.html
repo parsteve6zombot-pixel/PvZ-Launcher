@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PvZ-Launcher</title>
+    <link rel="stylesheet" href="/css-files/pvz-youtubers.css">
+</head>
+<body>
+    <div class="main-conteiner">
+        <div class="bar">
+            <div class="tooltip-container">
+                <a href="main.html">
+                    <button class="btn-home" type="button">
+                        <img class="btn-image" src="/image-files/home-page-light-theme.png" alt="Home">
+                    </button>
+                </a>
+                <span class="tooltip-text">Главная страница</span>
+            </div>
+            <p class="line">———</p>
+            <div class="tooltip-container">
+                <a href="pvz1.html">
+                    <button class="btn-pvz1" type="button">
+                        <img class="btn-image" src="/image-files/pvz1-icon-page.webp" alt="PvZ1">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 1 моды и фан-игры</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz2.html">
+                    <button class="btn-pvz2" type="button">
+                        <img class="btn-image" src="/image-files/pvz2-icon-page.png" alt="PvZ2">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 2 моды и фан-игры</span>
+            </div>
+            <div class="tooltip-container">
+                <button class="btn-pvz-youtubers" type="button">
+                    <img class="btn-image" src="/image-files/youtube-page.png" alt="YouTube">
+                </button>
+                <span class="tooltip-text">Вы уже на этой странице</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="settings-Ru.html">
+                    <button class="btn-settings" type="button">
+                        <img class="btn-image" src="/image-files/settings-page-light-theme.png" alt="Settings">
+                    </button>
+                </a>
+                <span class="tooltip-text">Настройки</span>
+            </div>
+        </div>
+        <div class="div-page-and-search">
+            <div class="div-page">
+                <h1 class="heading-text">Ютуберы по pvz, на которых я советую вам подписаться  :)</h1>
+            </div>
+            <div class="div-search-language-and-login">
+                <form onsubmit="return false;">
+                    <input class="input" type="text" id="name" autocomplete="off" placeholder="Поиск ютуберов по pvz">
+                    <div class="tooltip-header">
+                        <button class="btn-search" type="submit">
+                            <img src="/image-files/search.svg" alt="Search">
+                        </button>
+                        <span class="tooltip-text">Поиск</span>
+                    </div>
+                </form>
+                <div class="right-group">
+                    <div class="theme-wrapper">
+                        <button type="button" onclick="toggleThemeMenu()" id="themeButton" class="changing-themes">
+                            <span id="current-theme">Светлая тема <img src="/image-files/sun.svg" alt=""></span>
+                            <img id="themeArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                        </button>
+                        <div id="themeMenu" class="theme-dropdown">
+                            <button type="button" class="theme-option active"
+                                onclick="setTheme('Светлая тема <img src=\'/image-files/sun.svg\'>')">
+                                Светлая тема <img src="/image-files/sun.svg">
+                            </button>
+                            <button type="button" class="theme-option"
+                                onclick="setTheme('Тёмная тема <img src=\'/image-files/moon.svg\'>')">
+                                Тёмная тема <img src="/image-files/moon.svg">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="language-wrapper">
+                        <button type="button" onclick="toggleLangMenu()" id="langButton" class="changing-languages">
+                            <span id="current-lang">RU</span>
+                            <img id="langArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                        </button>
+                        <div id="langMenu" class="lang-dropdown">
+                            <button type="button" class="lang-option active" onclick="setLang('RU')">RU</button>
+                            <button type="button" class="lang-option" onclick="setLang('EN')">EN</button>
+                        </div>
+                    </div>
+                    <div class="div-login">
+                        <a href="login.html" class="login-link">
+                            <button class="div-btn-login">
+                                <div class="btn-login">
+                                    <div class="div-border-img">
+                                        <img class="images" src="/image-files/person.png">
+                                    </div>
+                                </div>
+                                <div class="div-txt-login">
+                                    <p class="txt-login">Войти</p>
+                                </div>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="main-site">
+                <div class="div-scroll-bar">
+                    <p>Русскоязычные ютуберы:</p>
+                    <div class="div-for-youtubers">
+                        <a href="#" class="link">
+                            <button class="btn-for-youtuber">
+                                <div class="div-for-div-youtuber-img">
+                                    <div class="div-youtuber-img">
+                                        <img class="images" src="/image-files/youtubers-avatar-1.jpg">
+                                    </div>
+                                </div>
+                                <div class="div-youtuber-name">
+                                    <p class="youtuber-name">How, What and Why</p>
+                                </div>
+                            </button>
+                        </a>
+                        <a href="#" class="link">
+                            <button class="btn-for-youtuber">
+                                <div class="div-for-div-youtuber-img">
+                                    <div class="div-youtuber-img">
+                                        <img class="images" src="/image-files/youtubers-avatar-2.jpg">
+                                    </div>
+                                </div>
+                                <div class="div-youtuber-name">
+                                    <p class="youtuber-name">ПлейАлексФ</p>
+                                </div>
+                            </button>
+                        </a>
+                        <a href="#" class="link">
+                            <button class="btn-for-youtuber">
+                                <div class="div-for-div-youtuber-img">
+                                    <div class="div-youtuber-img">
+                                        <img class="images" src="/image-files/youtubers-avatar-3.jpg">
+                                    </div>
+                                </div>
+                                <div class="div-youtuber-name">
+                                    <p class="youtuber-name">LorK</p>
+                                </div>
+                            </button>
+                        </a>
+                        <a href="#" class="link">
+                            <button class="btn-for-youtuber">
+                                <div class="div-for-div-youtuber-img">
+                                    <div class="div-youtuber-img">
+                                        <img class="images" src="/image-files/youtubers-avatar-4.jpg">
+                                    </div>
+                                </div>
+                                <div class="div-youtuber-name">
+                                    <p class="youtuber-name">PvZ Дичь</p>
+                                </div>
+                            </button>
+                        </a>
+                    </div>
+                    <div id="windowRegistrationOrLogin" class="window-menu-account-registration-or-login">
+                            <div id="cursorHintTwo" class="cursor-closed-window-registration">Нажмите, чтобы закрыть</div>
+                            <div class="div-btn-closed">
+                                <p class="txt-menu">Русскоязычный ютубер Hwaw</p>
+                                <button class="btn-closed" onclick="closeWindowRegistrationOrLogin()">x</button>
+                            </div>
+                            <div class="div-txt-and-btn">
+                                <p class="txt">Имеет 2 ютуб канала:</p>
+                                <div class="div-txts-channels">
+                                    <p class="txt">Основной канал:</p>
+                                    <p class="txt">Дополнительный:</p>
+                                </div>
+                                <div class="div-youtuber-with-2-channels">
+                                    <div class="div-link-youtuber-chanel">
+                                        <a href="https://www.youtube.com/@HWaW" target="_blank">
+                                            <button class="btn-checkbox">
+                                            <img class="youtuber-img" src="/image-files/youtubers-avatar-1.jpg" alt="">
+                                            </button>
+                                        </a>
+                                        <p class="txt-youtuber-name-link">How, What and Why</p>
+                                    </div>
+                                    <div class="div-link-youtuber-chanel">
+                                        <button class="btn-checkbox">
+                                        <a href="https://www.youtube.com/@kacherizhkaa" target="_blank">
+                                            <img class="youtuber-img" src="/image-files/channels4_profile.jpg" alt="">
+                                        </a>
+                                        </button>
+                                        <p class="txt-youtuber-name-link">Kacherizka</p>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/js-files/pvz-youtubers.js"></script>
+</body>
+
+</html>

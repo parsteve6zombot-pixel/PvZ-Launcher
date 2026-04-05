@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход и Регистрация</title>
+    <link rel="stylesheet" href="/css-files/login.css">
+</head>
+<body>
+    <div class="container">
+        <div id="loginForm" class="hidden">
+            <h1>Вход</h1>
+            <form>
+                <div class="form-group">
+                    <label for="loginEmail">Email:</label>
+                    <input type="email" id="loginEmail" placeholder="Ваша почта">
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Пароль:</label>
+                    <input class="input-password" type="password" id="loginPassword" placeholder="Пароль (для сайта)"
+                        maxlength="25">
+                    <button class="hide-show-password" type="button">
+                        <img src="/image-files/show-eye.svg" alt="">
+                    </button>
+                </div>
+                <div class="form-group">
+                    <label for="loginPasswordConfirm">Подтвердите пароль:</label>
+                    <input class="input-password" type="password" id="loginPasswordConfirm"
+                        placeholder="Подтвердите пароль" maxlength="25">
+                    <button class="hide-show-password" type="button">
+                        <img src="/image-files/show-eye.svg" alt="">
+                    </button>
+                </div>
+                <button class="login-button" type="submit">Войти</button>
+            </form>
+            <div class="toggle-link">
+                Нет аккаунта? <a href="registration.html">Зарегистрироваться</a>
+            </div>
+            <div class="theme-and-lang-div">
+                <div class="theme-wrapper">
+                    <button type="button" onclick="toggleThemeMenu()" id="themeButton" class="changing-themes">
+                        <span id="current-theme">Выбрать цвет темы</span>
+                        <img id="themeArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                    </button>
+                    <div id="themeMenu" class="theme-dropdown">
+                        <button type="button" class="theme-option active" onclick="setTheme('Светлая тема')">Светлая
+                            тема
+                        </button>
+                        <button type="button" class="theme-option" onclick="setTheme('Тёмная тема')">
+                            Тёмная тема
+                        </button>
+                    </div>
+                </div>
+                <div class="language-wrapper">
+                    <button type="button" onclick="toggleLangMenu()" id="langButton" class="changing-languages">
+                        <span id="current-lang">Выберите язык</span>
+                        <img id="langArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                    </button>
+                    <div id="langMenu" class="lang-dropdown">
+                        <button type="button" class="lang-option active" onclick="setLang('Русский')">Русский</button>
+                        <button type="button" class="lang-option" onclick="setLang('Английский')">Английский</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/js-files/login.js"></script>
+</body>
+</html>

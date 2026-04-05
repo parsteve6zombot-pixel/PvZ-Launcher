@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PvZ-Launcher</title>
+    <link rel="stylesheet" href="/css-files/settings.css">
+</head>
+
+<body>
+    <div class="main-conteiner">
+        <div class="bar">
+            <div class="tooltip-container">
+                <a href="main.html">
+                    <button class="btn-home" type="button">
+                        <img class="btn-image-dark-light" src="/image-files/home-page-light-theme.png" alt="Home">
+                    </button>
+                </a>
+                <span class="tooltip-text">Home page</span>
+            </div>
+            <p class="line">———</p>
+            <div class="tooltip-container">
+                <a href="pvz1.html">
+                    <button class="btn-pvz1" type="button">
+                        <img class="btn-image" src="/image-files/pvz1-icon-page.webp" alt="PvZ1">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 1 Mods</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz2.html">
+                    <button class="btn-pvz2" type="button">
+                        <img class="btn-image" src="/image-files/pvz2-icon-page.png" alt="PvZ2">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 2 Mods</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz-youtubers.html">
+                    <button class="btn-pvz-youtubers" type="button">
+                        <img class="btn-image" src="/image-files/youtube-page.png" alt="YouTube">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ YouTubers</span>
+            </div>
+            <div class="tooltip-container">
+                <button class="btn-settings" type="button">
+                    <img class="btn-image-dark-light" src="/image-files/settings-page-light-theme.png" alt="Settings">
+                </button>
+                <span class="tooltip-text">You are already on this page</span>
+            </div>
+        </div>
+        <div class="div-btn-and-settings">
+            <div class="div-btn">
+                <div class="tooltip-header">
+                    <a href="javascript:history.back()">
+                        <button class="btn-go-back">
+                            <img class="img-go-back" src="/image-files/back-arrow-light.svg" alt="">
+                        </button>
+                    </a>
+                    <span class="tooltip-text-for-btn-go-back">Go back</span>
+                </div>
+                <h1 class="heading-text">Settings</h1>
+            </div>
+            <div class="main-site">
+                <div class="div-scroll-bar">
+                    <p style="margin: 0 0 15px;">Choose a theme color:</p>
+                    <div class="checkbox-container">
+                        <input type="radio" id="standart-theme-check" name="theme" value="default"
+                            class="hidden-checkbox" checked>
+                        <label for="standart-theme-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span></span>Default
+                        </label>
+                        <input type="radio" id="dark-theme-check" name="theme" value="dark" class="hidden-checkbox">
+                        <label for="dark-theme-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span></span>Dark theme
+                        </label>
+                        <input type="radio" id="light-theme-check" name="theme" value="light" class="hidden-checkbox">
+                        <label for="light-theme-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>Light theme
+                        </label>
+                    </div>
+                    <p>Select language:</p>
+                    <div class="checkbox-container">
+                        <input type="radio" id="ru-language-check" name="lang" value="ru" class="hidden-checkbox"
+                            checked>
+                        <label for="ru-language-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span></span>Russian
+                        </label>
+                        <input type="radio" id="en-language-check" name="lang" value="en" class="hidden-checkbox">
+                        <label for="en-language-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>English
+                        </label>
+                    </div>
+                    <p>Your profile:</p>
+                    <div class="div-for-profile-user-without-account">
+                        <div class="div-img-and-color-correction-for-users">
+                            <a href="#" class="link" data-tooltip="Change your pro- file avatar">
+                                <button class="btn-img-person">
+                                    <div class="div-for-div-img-person">
+                                        <div class="div-img-person">
+                                            <img class="img-person" src="/image-files/person.png">
+                                        </div>
+                                    </div>
+                                </button>
+                            </a>
+                            <a href="#" class="link" data-tooltip="Change theme color for your profile">
+                                <div class="div-color-correction-for-users">
+                                    <div class="color-wheel" id="wheel" onmousedown="startLoadingAndReload(event)">
+                                        <div class="center-dot" id="cursor"></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="div-for-inputs">
+                            <input class="input-nickname" type="name" maxlength="25" id="trigger-input"
+                                autocomplete="off" placeholder="Your nickname (required field)">
+                            <textarea class="input-description" id="trigger-textarea" maxlength="500"
+                                placeholder="Your description (optional field)"></textarea>
+                        </div>
+                        <div id="windowRegistrationOrLogin" class="window-menu-account-registration-or-login">
+                            <div id="cursorHintTwo" class="cursor-closed-window-registration">Click to close</div>
+                            <div class="div-btn-closed">
+                                <p class="txt-menu">Your account</p>
+                                <button class="btn-closed" onclick="closeWindowRegistrationOrLogin()">x</button>
+                            </div>
+                            <div class="div-txt-and-btn">
+                                <p class="txt-question">To get started, registration or login to your account!</p> 
+                                <a href="registration.html">
+                                    <button class="btn-registration">Registration</button>
+                                </a>
+                                <a href="login.html">
+                                    <button class="btn-login">Login</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="reset-settings" onclick="showModal()">Reset settings</button>
+                    <div id="windowModal" class="window-menu-reset-settings">
+                        <div id="cursorHint" class="cursor-closed">Click to close</div>
+                        <div class="div-btn-closed">
+                            <p class="txt-menu">Reset settings</p>
+                            <button class="btn-closed" onclick="closeModal()">x</button>
+                        </div>
+                        <div class="div-txt-and-btn">
+                            <p class="txt-question">Are you sure you want to reset the settings?</p>
+                            <button class="btn-reset-settings">Yes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/js-files/settings.js"></script>
+</body>
+
+</html>

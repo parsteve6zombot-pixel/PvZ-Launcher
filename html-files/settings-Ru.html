@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PvZ-Launcher — Настройки</title>
+    <link rel="stylesheet" href="/css-files/settings.css">
+</head>
+<body>
+    <div class="main-conteiner">
+        <div class="bar">
+            <div class="tooltip-container">
+                <a href="main.html">
+                    <button class="btn-home" type="button">
+                        <img class="btn-image-dark-light" src="/image-files/home-page-light-theme.png" alt="Home">
+                    </button>
+                </a>
+                <span class="tooltip-text">Главная страница</span>
+            </div>
+            <p class="line">———</p>
+            <div class="tooltip-container">
+                <a href="pvz1.html">
+                    <button class="btn-pvz1" type="button">
+                        <img class="btn-image" src="/image-files/pvz1-icon-page.webp" alt="PvZ1">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 1 моды и фан-игры</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz2.html">
+                    <button class="btn-pvz2" type="button">
+                        <img class="btn-image" src="/image-files/pvz2-icon-page.png" alt="PvZ2">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 2 моды и фан-игры</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz-youtubers.html">
+                    <button class="btn-pvz-youtubers" type="button">
+                        <img class="btn-image" src="/image-files/youtube-page.png" alt="YouTube">
+                    </button>
+                </a>
+                <span class="tooltip-text">Ютуберы по pvz</span>
+            </div>
+            <div class="tooltip-container">
+                <button class="btn-settings" type="button">
+                    <img class="btn-image-dark-light" src="/image-files/settings-page-light-theme.png" alt="Settings">
+                </button>
+                <span class="tooltip-text">Вы уже на этой странице</span>
+            </div>
+        </div>
+        <div class="div-btn-and-settings">
+            <div class="div-btn">
+                <div class="tooltip-header">
+                    <a href="javascript:history.back()">
+                        <button class="btn-go-back">
+                            <img class="img-go-back" src="/image-files/back-arrow-light.svg" alt="">
+                        </button>
+                    </a>
+                    <span class="tooltip-text-for-btn-go-back">Вернуться назад</span>
+                </div>
+                <h1 class="heading-text">Настройки</h1>
+            </div>
+            <div class="main-site">
+                <div class="div-scroll-bar">
+                    <p style="margin: 0 0 15px;">Выберите цвет темы:</p>
+                    <div class="checkbox-container">
+                        <input type="radio" id="standart-theme-check" name="theme" value="default"
+                            class="hidden-checkbox" checked>
+                        <label for="standart-theme-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>По умолчанию
+                        </label>
+                        <input type="radio" id="dark-theme-check" name="theme" value="dark" class="hidden-checkbox">
+                        <label for="dark-theme-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>Тёмная тема
+                        </label>
+                        <input type="radio" id="light-theme-check" name="theme" value="light" class="hidden-checkbox">
+                        <label for="light-theme-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>Светлая тема
+                        </label>
+                    </div>
+                    <p>Выберите язык:</p>
+                    <div class="checkbox-container">
+                        <input type="radio" id="ru-language-check" name="lang" value="ru" class="hidden-checkbox"
+                            checked>
+                        <label for="ru-language-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>Русский
+                        </label>
+                        <input type="radio" id="en-language-check" name="lang" value="en" class="hidden-checkbox">
+                        <label for="en-language-check" class="btn-checkbox">
+                            <span class="checkbox-icon"></span>Английский
+                        </label>
+                    </div>
+                    <p>Ваш профиль:</p>
+                    <div class="div-for-profile-user-without-account">
+                        <div class="div-img-and-color-correction-for-users">
+                            <a href="#" class="link" data-tooltip="Сменить аватар- ку для профиля">
+                                <button class="btn-img-person">
+                                    <div class="div-for-div-img-person">
+                                        <div class="div-img-person">
+                                            <img class="img-person" src="/image-files/person.png">
+                                        </div>
+                                    </div>
+                                </button>
+                            </a>
+                            <a href="#" class="link" data-tooltip="Сменить цвет темы для профиля">
+                                <div class="div-color-correction-for-users">
+                                    <div class="color-wheel" id="wheel" onmousedown="startLoadingAndReload(event)">
+                                        <div class="center-dot" id="cursor"></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="div-for-inputs">
+                            <input class="input-nickname" type="name" maxlength="25" id="trigger-input"
+                                autocomplete="off" placeholder="Ваш никнейм (обязательное поле)">
+                            <textarea class="input-description" id="trigger-textarea" maxlength="500"
+                                placeholder="Ваше описание (необязательное поле)"></textarea>
+                        </div>
+                        <div id="windowRegistrationOrLogin" class="window-menu-account-registration-or-login">
+                            <div id="cursorHintTwo" class="cursor-closed-window-registration">Нажмите, чтобы закрыть</div>
+                            <div class="div-btn-closed">
+                                <p class="txt-menu">Ваш аккаунт</p>
+                                <button class="btn-closed" onclick="closeWindowRegistrationOrLogin()">x</button>
+                            </div>
+                            <div class="div-txt-and-btn">
+                                <p class="txt-question">Для начала зарегестрируйтесь или войдите в аккаунт!</p>
+                                <a href="registration.html">
+                                    <button class="btn-registration">Зарегестрироваться</button>
+                                </a>
+                                <a href="login.html">
+                                    <button class="btn-login">Войти</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="reset-settings" onclick="showModal()">Сбросить настройки</button>
+                    <div id="windowModal" class="window-menu-reset-settings">
+                        <div id="cursorHint" class="cursor-closed">Нажмите, чтобы закрыть</div>
+                        <div class="div-btn-closed">
+                            <p class="txt-menu">Сброс настроек</p>
+                            <button class="btn-closed" onclick="closeModal()">x</button>
+                        </div>
+                        <div class="div-txt-and-btn">
+                            <p class="txt-question">Вы уверены, что хотите сбросить настройки?</p>
+                            <button class="btn-reset-settings">Да</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/js-files/settings.js"></script>
+</body>
+</html>

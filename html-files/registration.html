@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход и Регистрация</title>
+    <link rel="stylesheet" href="/css-files/registration.css">
+</head>
+<body>
+    <div class="container">
+        <div id="registerForm">
+            <h1>Регистрация</h1>
+            <form>
+                <div class="form-group">
+                    <label for="registerName">Имя:</label>
+                    <input type="text" id="registerName" autocomplete="off" maxlength="25"
+                        placeholder="Имя (для сайта)">
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email:</label>
+                    <input type="email" id="registerEmail" placeholder="Ваша почта">
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Пароль:</label>
+                    <input class="input-password" type="password" id="registerPassword" placeholder="Пароль (для сайта)"
+                        maxlength="25">
+                    <button class="hide-show-password" type="button">
+                        <img src="/image-files/show-eye.svg" alt="">
+                    </button>
+                </div>
+                <div class="form-group">
+                    <label for="registerPasswordConfirm">Подтвердите пароль:</label>
+                    <input class="input-password" type="password" id="registerPasswordConfirm"
+                        placeholder="Подтвердите пароль" maxlength="25">
+                    <button class="hide-show-password" type="button">
+                        <img src="/image-files/show-eye.svg" alt="">
+                    </button>
+                </div>
+                <button class="registration-button" type="submit">Зарегистрироваться</button>
+            </form>
+            <div class="toggle-link">
+                Уже есть аккаунт? <a href="login.html">Войти</a>
+            </div>
+            <div class="theme-and-lang-div">
+                <div class="theme-wrapper">
+                    <button type="button" onclick="toggleThemeMenu()" id="themeButton" class="changing-themes">
+                        <span id="current-theme">Выбрать цвет темы</span>
+                        <img id="themeArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                    </button>
+                    <div id="themeMenu" class="theme-dropdown">
+                        <button type="button" class="theme-option active" onclick="setTheme('Светлая тема')">Светлая
+                            тема
+                        </button>
+                        <button type="button" class="theme-option" onclick="setTheme('Тёмная тема')">
+                            Тёмная тема
+                        </button>
+                    </div>
+                </div>
+                <div class="language-wrapper">
+                    <button type="button" onclick="toggleLangMenu()" id="langButton" class="changing-languages">
+                        <span id="current-lang">Выберите язык</span>
+                        <img id="langArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                    </button>
+                    <div id="langMenu" class="lang-dropdown">
+                        <button type="button" class="lang-option active" onclick="setLang('Русский')">Русский</button>
+                        <button type="button" class="lang-option" onclick="setLang('Английский')">Английский</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/js-files/registration.js"></script>
+</body>
+</html>

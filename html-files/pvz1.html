@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PvZ-Launcher</title>
+    <link rel="stylesheet" href="/css-files/pvz1.css">
+</head>
+
+<body>
+    <div class="main-conteiner">
+        <div class="bar">
+            <div class="tooltip-container">
+                <a href="main.html">
+                    <button class="btn-home" type="button">
+                        <img class="btn-image" src="/image-files/home-page-light-theme.png" alt="Home">
+                    </button>
+                </a>
+                <span class="tooltip-text">Главная страница</span>
+            </div>
+            <p class="line">———</p>
+            <div class="tooltip-container">
+                <button class="btn-pvz1" type="button">
+                    <img class="btn-image" src="/image-files/pvz1-icon-page.webp" alt="PvZ1">
+                </button>
+                <span class="tooltip-text">Вы уже на этой странице</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz2.html">
+                    <button class="btn-pvz2" type="button">
+                        <img class="btn-image" src="/image-files/pvz2-icon-page.png" alt="PvZ2">
+                    </button>
+                </a>
+                <span class="tooltip-text">PvZ 2 моды и фан-игры</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="pvz-youtubers.html">
+                    <button class="btn-pvz-youtubers" type="button">
+                        <img class="btn-image" src="/image-files/youtube-page.png" alt="YouTube">
+                    </button>
+                </a>
+                <span class="tooltip-text">Ютуберы по pvz</span>
+            </div>
+            <div class="tooltip-container">
+                <a href="settings-Ru.html">
+                    <button class="btn-settings" type="button">
+                        <img class="btn-image" src="/image-files/settings-page-light-theme.png" alt="Settings">
+                    </button>
+                </a>
+                <span class="tooltip-text">Настройки</span>
+            </div>
+        </div>
+        <div class="div-page-and-search">
+            <div class="div-page">
+                <h1 class="heading-text">PvZ 1  моды и фан-игры</h1>
+            </div>
+            <div class="div-search-language-and-login">
+                <form onsubmit="return false;">
+                    <input class="input" type="text" id="name" autocomplete="off"
+                        placeholder="Поиск модов/фан-игр по pvz1">
+                    <div class="tooltip-header">
+                        <button class="btn-search" type="submit">
+                            <img src="/image-files/search.svg" alt="Search">
+                        </button>
+                        <span class="tooltip-text">Поиск</span>
+                    </div>
+                </form>
+                <div class="right-group">
+                    <div class="language-wrapper">
+                        <button type="button" onclick="toggleLangMenu()" id="myButton" class="changing-languages">
+                            <span id="current-lang">RU</span>
+                            <img id="myImage" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
+                        </button>
+                        <div id="langMenu" class="lang-dropdown">
+                            <button type="button" class="lang-option active" onclick="setLang('RU')">RU</button>
+                            <button type="button" class="lang-option" onclick="setLang('EN')">EN</button>
+                        </div>
+                    </div>
+                    <div class="div-login">
+                        <button class="btn-login" type="button">
+                            <img class="img-login" src="/image-files/person.png" alt="Login">Войти
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="main-site">
+                <div class="div-scroll-bar">
+                    <div class="profile-card">
+                        <div class="avatar-container">
+                            <button class="btn-change-avatar">
+                                <div class="avatar">
+                                    <img src="/image-files/ava.png" alt="" style="border-radius: 50%; width: 100%;">
+                                </div>
+                            </button>
+                        </div>
+                        <div class="div-padding">
+                            <div class="div-user-name">
+                                <input class="input-user-name" type="name" maxlength="25" placeholder="Parsteve">
+                            </div>
+                            <div class="div-input-user-description">
+                                <textarea class="input-user-description" type="text" placeholder="Описание"
+                                    maxlength="500"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/js-files/main.js"></script>
+</body>
+
+</html>
