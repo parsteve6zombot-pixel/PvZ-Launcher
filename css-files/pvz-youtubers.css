@@ -149,12 +149,12 @@ body::-webkit-scrollbar {
     transition: all 0.3s ease;
     pointer-events: auto;
 }
-.btn-home:hover, btn-pvz1:hover, .btn-pvz2:hover, .btn-settings:hover {
+.btn-home:hover, .btn-pvz1:hover, .btn-pvz2:hover, .btn-settings:hover {
     background-color: rgb(146, 146, 146);
     outline: 2px solid rgb(186, 186, 186);
     outline-offset: 2px;
 }
-.btn-home:active, btn-pvz1:active, .btn-pvz2:active, .btn-settings:active {
+.btn-home:active, .btn-pvz1:active, .btn-pvz2:active, .btn-settings:active {
     background-color: rgb(208, 208, 208);
     outline: 2px solid rgb(230, 230, 230);
     outline-offset: 2px;

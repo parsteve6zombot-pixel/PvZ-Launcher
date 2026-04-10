@@ -14,18 +14,66 @@ body {
 }
 
 .container {
-    background: rgb(32, 32, 32);
-    border-radius: 10px;
-    width: 100%;
-    max-width: 430px;
-    padding: 20px 33px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 430px;
+    padding: 20px 22px;
+}
+
+.div-btn-closed {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    background-color: rgb(71, 71, 71);
+    width: 410px;
+    border-radius: 5px 5px 0 0;
+    padding: 18.7px 10px;
+    cursor: default;
 }
 
 h1 {
-    text-align: center;
     color: white;
-    margin-bottom: 30px;
+    user-select: none;
+    margin: 0 auto;
     font-size: 24px;
+}
+
+.btn-closed {
+    display: flex;
+    position: absolute;
+    background: #d40000;
+    color: rgb(201, 201, 201);
+    font-size: 40px;
+    padding: 10px 6px;
+    border: none;
+    border-radius: 0 5px 0 0;
+    cursor: pointer;
+    height: 66.5px;
+    right: 0;
+    top: 0;
+    z-index: 3001;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+.btn-closed:hover {
+    background-color: #d40000;
+    box-shadow: 0 0 25px 10px rgba(212, 0, 0, 0.7);
+    color: rgb(215, 215, 215);
+}
+
+.btn-closed:active {
+    background-color: rgb(255, 26, 71);
+    box-shadow: 0 0 25px 10px rgba(255, 26, 71, 0.8);
+    color: rgb(255, 255, 255);
+}
+
+.div-txt-and-btn {
+    background: rgb(32, 32, 32);
+    border-radius: 0 0 15px 15px;
+    padding: 20px 22px;
 }
 
 .form-group {
@@ -113,11 +161,11 @@ input::placeholder,
 .hide-show-password:active {
     background-color: #555555;
 }
-
+.login-button,
 .registration-button {
     width: 100%;
     padding: 12px;
-    background-color: #353535;
+    background-color: #454545;
     color: white;
     border: none;
     border-radius: 10px;
@@ -128,12 +176,14 @@ input::placeholder,
     transition: all 0.3s ease;
 }
 
+.login-button:hover,
 .registration-button:hover {
-    background-color: #444;
+    background-color: #5d5d5d;
 }
 
+.login-button:active,
 .registration-button:active {
-    background-color: #555555;
+    background-color: #7d7d7d;
 }
 
 .toggle-link {

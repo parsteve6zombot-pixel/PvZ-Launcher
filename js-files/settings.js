@@ -4,15 +4,15 @@ document.addEventListener('DOMContentLoaded', () => {
     if (backBtn) {
         backBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            e.stopPropagation();
-            if (document.referrer.includes('settings-')) {
-                window.history.go(-2);
-            } else {
+            if (document.referrer && window.history.length > 1) {
                 window.history.back();
+            } else {
+                window.location.replace('index.html'); 
             }
         });
     }
 });
+
 
 
 
@@ -57,31 +57,32 @@ themeRadios.forEach(radio => {
 
 // Функция языка
 const langRadios = document.querySelectorAll('input[name="lang"]');
+
 function getCurrentLang() {
     const savedLang = localStorage.getItem('selected-lang');
     if (savedLang) return savedLang;
     const browserLang = (navigator.language || navigator.userLanguage).substring(0, 2).toLowerCase();
     return browserLang === 'ru' ? 'ru' : 'en';
 }
+
 const targetLang = getCurrentLang();
 const currentPage = window.location.pathname;
-
 if (targetLang === 'ru' && !currentPage.includes('settings-Ru')) {
-    window.location.href = 'settings-Ru.html';
+    window.location.replace('settings-Ru.html'); 
 } else if (targetLang === 'en' && !currentPage.includes('settings-Eng')) {
-    window.location.href = 'settings-Eng.html';
+    window.location.replace('settings-Eng.html');
 }
-
-document.querySelector(`input[value="${targetLang}"]`).checked = true;
+const currentInput = document.querySelector(`input[name="lang"][value="${targetLang}"]`);
+if (currentInput) currentInput.checked = true;
 
 langRadios.forEach(radio => {
     radio.addEventListener('change', (e) => {
         const selected = e.target.value;
         localStorage.setItem('selected-lang', selected);
         if (selected === 'ru') {
-            window.location.href = 'settings-Ru.html';
+            window.location.replace('settings-Ru.html');
         } else {
-            window.location.href = 'settings-Eng.html';
+            window.location.replace('settings-Eng.html');
         }
     });
 });
@@ -177,26 +178,45 @@ function startLoadingAndReload(event) {
 
 // Окно регистрации (для инпутов)
 const inputsReg = document.querySelectorAll('.input-nickname, .input-description');
+const authModal = document.querySelector('.window-menu-account-registration-or-login'); 
+
 inputsReg.forEach(input => {
+    // 1. ЗАПРЕТ ВСТАВКИ
+    input.addEventListener('paste', function(e) {
+        e.preventDefault(); // Блокирует вставку полностью
+    });
+
+    // 2. ЛОГИКА СТИРАНИЯ И ОТКРЫТИЯ ОКНА
     input.addEventListener('input', function() {
         if (this.value.length > 0) {
             const element = this;
+            
+            element.blur();
             element.readOnly = true;
+
             const interval = setInterval(() => {
                 if (element.value.length > 0) {
                     element.value = element.value.slice(0, -1);
                 } else {
                     clearInterval(interval);
                     element.readOnly = false;
-                    if (modalReg) {
-                        modalReg.style.display = 'flex';
-                        setTimeout(() => modalReg.classList.add('active'), 10);
+
+                    if (authModal) {
+                        authModal.style.display = 'flex';
+                        if (document.activeElement) {
+                            document.activeElement.blur();
+                        }
+                        setTimeout(() => {
+                            authModal.classList.add('active');
+                        }, 10);
                     }
                 }
             }, 30);
         }
     });
 });
+
+
 
 
 
@@ -232,7 +252,7 @@ if (btnResetSettings) {
         localStorage.removeItem('selected-lang');
         const browserLang = (navigator.language || navigator.userLanguage).substring(0, 2).toLowerCase();
         const targetFile = (browserLang === 'ru') ? 'settings-Ru.html' : 'settings-Eng.html';
-        window.location.href = targetFile;
+        window.location.replace(targetFile);
     });
 }
 contentFlex.forEach(block => {

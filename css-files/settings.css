@@ -62,7 +62,6 @@ body.light-theme {
     --color-inputs-placeholder: #666666;
 }
 
-
 @font-face {
     font-family: 'Pvz2Font';
     src: url('../fonts/pvz2.ttf') format('truetype');
@@ -538,6 +537,7 @@ body::-webkit-scrollbar {
     padding: 5px 10px;
     font-size: 30px;
     z-index: 3002;
+    user-select: none;
     white-space: nowrap;
     color: rgb(40, 40, 40);
     opacity: 0;

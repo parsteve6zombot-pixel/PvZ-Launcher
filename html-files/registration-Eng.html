@@ -3,67 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Вход и Регистрация</title>
+    <title>PvZ-Launcher — Registration</title>
     <link rel="stylesheet" href="/css-files/registration.css">
 </head>
 <body>
     <div class="container">
         <div id="registerForm">
-            <h1>Регистрация</h1>
+            <h1>Registration</h1>
             <form>
                 <div class="form-group">
-                    <label for="registerName">Имя:</label>
+                    <label for="registerName">Name:</label>
                     <input type="text" id="registerName" autocomplete="off" maxlength="25"
-                        placeholder="Имя (для сайта)">
+                        placeholder="Name (for website)">
                 </div>
                 <div class="form-group">
                     <label for="registerEmail">Email:</label>
-                    <input type="email" id="registerEmail" placeholder="Ваша почта">
+                    <input type="email" id="registerEmail" placeholder="Your email">
                 </div>
                 <div class="form-group">
-                    <label for="registerPassword">Пароль:</label>
-                    <input class="input-password" type="password" id="registerPassword" placeholder="Пароль (для сайта)"
+                    <label for="registerPassword">Password:</label>
+                    <input class="input-password" type="password" id="registerPassword" placeholder="Password (for website)"
                         maxlength="25">
                     <button class="hide-show-password" type="button">
                         <img src="/image-files/show-eye.svg" alt="">
                     </button>
                 </div>
                 <div class="form-group">
-                    <label for="registerPasswordConfirm">Подтвердите пароль:</label>
+                    <label for="registerPasswordConfirm">Confirm Password:</label>
                     <input class="input-password" type="password" id="registerPasswordConfirm"
-                        placeholder="Подтвердите пароль" maxlength="25">
+                        placeholder="Confirm password" maxlength="25">
                     <button class="hide-show-password" type="button">
                         <img src="/image-files/show-eye.svg" alt="">
                     </button>
                 </div>
-                <button class="registration-button" type="submit">Зарегистрироваться</button>
+                <button class="registration-button" type="submit">Register</button>
             </form>
             <div class="toggle-link">
-                Уже есть аккаунт? <a href="login.html">Войти</a>
+                Already have an account? <a href="login.html">Login</a>
             </div>
             <div class="theme-and-lang-div">
                 <div class="theme-wrapper">
                     <button type="button" onclick="toggleThemeMenu()" id="themeButton" class="changing-themes">
-                        <span id="current-theme">Выбрать цвет темы</span>
+                        <span id="current-theme">Choose theme color</span>
                         <img id="themeArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
                     </button>
                     <div id="themeMenu" class="theme-dropdown">
-                        <button type="button" class="theme-option active" onclick="setTheme('Светлая тема')">Светлая
-                            тема
+                        <button type="button" class="theme-option active" onclick="setTheme('Light theme')">Light theme
                         </button>
-                        <button type="button" class="theme-option" onclick="setTheme('Тёмная тема')">
-                            Тёмная тема
+                        <button type="button" class="theme-option" onclick="setTheme('Dark theme')">Dark theme
                         </button>
                     </div>
                 </div>
                 <div class="language-wrapper">
                     <button type="button" onclick="toggleLangMenu()" id="langButton" class="changing-languages">
-                        <span id="current-lang">Выберите язык</span>
+                        <span id="current-lang">Choose language</span>
                         <img id="langArrow" src="/image-files/arrow-down.svg" style="transition: 0.5s;">
                     </button>
                     <div id="langMenu" class="lang-dropdown">
-                        <button type="button" class="lang-option active" onclick="setLang('Русский')">Русский</button>
-                        <button type="button" class="lang-option" onclick="setLang('Английский')">Английский</button>
+                        <button type="button" class="lang-option active" onclick="setLang('Russian')">Russian</button>
+                        <button type="button" class="lang-option" onclick="setLang('English')">English</button>
                     </div>
                 </div>
             </div>
